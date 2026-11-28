@@ -1,6 +1,6 @@
 {
   "source": "https://www.glasir.fo/wp-json/tribe/events/v1/events",
-  "updated_at": "2026-11-27T13:50:25Z",
+  "updated_at": "2026-11-28T12:58:05Z",
   "dates": {
     "2026-12-21": {
       "title": "Jólaferia"
@@ -112,6 +112,54 @@
     },
     "2027-10-17": {
       "title": "HEYSTFRÍTÍÐ"
+    },
+    "2027-12-18": {
+      "title": "JÓLAFRÍTÍÐ"
+    },
+    "2027-12-19": {
+      "title": "JÓLAFRÍTÍÐ"
+    },
+    "2027-12-20": {
+      "title": "JÓLAFRÍTÍÐ"
+    },
+    "2027-12-21": {
+      "title": "JÓLAFRÍTÍÐ"
+    },
+    "2027-12-22": {
+      "title": "JÓLAFRÍTÍÐ"
+    },
+    "2027-12-23": {
+      "title": "JÓLAFRÍTÍÐ"
+    },
+    "2027-12-24": {
+      "title": "JÓLAFRÍTÍÐ"
+    },
+    "2027-12-25": {
+      "title": "JÓLAFRÍTÍÐ"
+    },
+    "2027-12-26": {
+      "title": "JÓLAFRÍTÍÐ"
+    },
+    "2027-12-27": {
+      "title": "JÓLAFRÍTÍÐ"
+    },
+    "2027-12-28": {
+      "title": "JÓLAFRÍTÍÐ"
+    },
+    "2027-12-29": {
+      "title": "JÓLAFRÍTÍÐ"
+    },
+    "2027-12-30": {
+      "title": "JÓLAFRÍTÍÐ"
+    },
+    "2027-12-31": {
+      "title": "JÓLAFRÍTÍÐ"
+    },
+    "2028-01-01": {
+      "title": "JÓLAFRÍTÍÐ"
+    },
+    "2028-01-02": {
+      "title": "JÓLAFRÍTÍÐ"
     }
   }
 }
