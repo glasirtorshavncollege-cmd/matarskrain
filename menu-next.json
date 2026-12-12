@@ -1,0 +1,27 @@
+{
+  "source": "https://www.glasir.fo/um-skulan/kantinan-a-glasi/",
+  "week_start": "2026-12-14",
+  "updated_at": "2026-12-12T01:47:11Z",
+  "days": [
+    {
+      "day": "Mánadag",
+      "dish": "Pastafat"
+    },
+    {
+      "day": "Týsdag",
+      "dish": "Burgari við pulled pork (glutenfríur valmøguleiki)"
+    },
+    {
+      "day": "Mikudag",
+      "dish": "Bolla suppu og tomat suppu við flute (glutenfríur valmøguleiki)"
+    },
+    {
+      "day": "Hósdag",
+      "dish": "Kjøtfrikadellir við rómaeplum og sós"
+    },
+    {
+      "day": "Fríggjadag",
+      "dish": "Matskrá kemur seinni"
+    }
+  ]
+}
