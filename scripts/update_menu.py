@@ -172,11 +172,20 @@ def promote_next_menu(
     )
 
     if (
-        not payload
+        not isinstance(payload, dict)
         or payload.get("week_start") != expected_week
+        or not isinstance(payload.get("days"), list)
+        or len(payload["days"]) != len(DAYS)
+        or not all(
+            isinstance(row, dict)
+            and row.get("day") == day
+            and isinstance(row.get("dish"), str)
+            and row["dish"].strip()
+            for row, day in zip(payload["days"], DAYS)
+        )
     ):
         print(
-            "ÁVARING: menu-next.json hoyrir ikki til hesa vikuna; "
+            "ÁVARING: menu-next.json er ikki gild fyri hesa vikuna; "
             "hon verður slett og ikki flutt."
         )
 
@@ -292,7 +301,7 @@ def run_update(
         )
     )
 
-    promote_next_menu(
+    promoted = promote_next_menu(
         now_local,
         current=current,
         next_path=next_path
@@ -310,13 +319,29 @@ def run_update(
         current=current
     )
 
-    payload = fetcher(
-        week_start
-    )
+    try:
+        payload = fetcher(week_start)
+
+    except (requests.RequestException, RuntimeError) as exc:
+        if not promoted:
+            raise
+
+        # Let the workflow commit the validated menu
+        # even if the refresh failed.
+
+        print(
+            f"::warning::Heinting frá glasir.fo miseydnaðist "
+            f"({type(exc).__name__}). "
+            f"Goymi frammanundan heintaðu matarskránna "
+            f"fyri {week_start}."
+        )
+
+        return current
 
     # Safety invariant:
     # after Friday 13 and during weekend
     # CURRENT must never be touched.
+
     if (
         output == current
         and (
