@@ -1,0 +1,27 @@
+{
+  "source": "https://www.glasir.fo/um-skulan/kantinan-a-glasi/",
+  "week_start": "2026-12-28",
+  "updated_at": "2026-12-25T15:01:10Z",
+  "days": [
+    {
+      "day": "Mánadag",
+      "dish": "Eingin rættur er í dag"
+    },
+    {
+      "day": "Týsdag",
+      "dish": "Eingin rættur er í dag"
+    },
+    {
+      "day": "Mikudag",
+      "dish": "Eingin rættur er í dag"
+    },
+    {
+      "day": "Hósdag",
+      "dish": "Eingin rættur er í dag"
+    },
+    {
+      "day": "Fríggjadag",
+      "dish": "Eingin rættur er í dag"
+    }
+  ]
+}
