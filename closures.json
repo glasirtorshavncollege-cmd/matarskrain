@@ -1,10 +1,7 @@
 {
   "source": "https://www.glasir.fo/wp-json/tribe/events/v1/events",
-  "updated_at": "2026-12-31T12:17:31Z",
+  "updated_at": "2027-01-01T12:46:51Z",
   "dates": {
-    "2026-12-31": {
-      "title": "Jólaferia"
-    },
     "2027-01-01": {
       "title": "Jólaferia"
     },
